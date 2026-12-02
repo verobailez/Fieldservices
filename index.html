@@ -70,14 +70,11 @@
     @media(max-width:960px){.hero-inner{grid-template-columns:1fr 1fr;gap:30px;min-height:570px}.hero h1{font-size:clamp(3rem,6vw,5rem)}.cards{grid-template-columns:1fr 1fr}.card{min-height:460px}.card:last-child{grid-column:1/-1;min-height:390px}}
     @media(max-width:680px){html{scroll-padding-top:104px}.wrap{width:min(100% - 36px,var(--wrap))}.header-inner{min-height:104px;flex-wrap:wrap;align-content:center;gap:11px;padding-block:10px}.brand{font-size:1.35rem}.header-right{width:100%;gap:12px;justify-content:space-between}.header-right a{font-size:.68rem}.header-right .header-contact{padding:7px 9px;font-size:.66rem}.hero-inner{grid-template-columns:1fr;padding:51px 0 66px;gap:45px}.hero h1{font-size:clamp(3.4rem,13vw,5.5rem);margin:18px 0 23px}.hero-sub{font-size:.95rem}.hero-visual{aspect-ratio:2/3;min-height:0}.hero-index{display:none}.services{padding:72px 0 82px}.products{padding:72px 0 82px}.product-grid{gap:10px}.product-media{height:180px}.product-media.photo img{top:-30%}.product-media.photo-max img{top:-5%}.product-media.photo-plaqueta img{top:-18%}.product-media.photo-clean img{top:0}.product-body{padding:16px}.product h3{font-size:1.4rem}.product-spec{font-size:.75rem}.product-price{font-size:1.3rem}.product-cta{font-size:.68rem;padding:12px 6px}.section-head{display:block}.section-head p{margin-top:20px}.cards{grid-template-columns:1fr}.card,.card:last-child{grid-column:auto;min-height:0;padding:25px 26px 32px}.card-icon{margin:29px 0 25px}.card h3{max-width:none}.brands{margin-top:22px}.other-parts{align-items:flex-start;flex-direction:column;padding:22px}.other-parts .button{white-space:normal;width:100%}.footer-inner{align-items:flex-start;flex-direction:column}}
   .product-media.photo-contain{background:#fff}.product-media.photo-contain img{object-fit:contain}
-  .shop-window{display:block;overflow:hidden;background:#102119;color:#fff8eb;border:1px solid #849b78;text-decoration:none}
-    .shop-photo{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-    .shop-caption{display:flex;gap:14px;align-items:center;padding:12px 16px;font-size:clamp(1.1rem,2.3vw,1.75rem);line-height:1.13}
-    .shop-caption img{width:48px;height:64px;object-fit:cover}
-    .shop-caption span{margin-left:auto;color:#b7ed70}
+  .shop-window{display:block;width:min(100%,385px);justify-self:center;background:#102119;border:1px solid #849b78}
+    .shop-photo{display:block;width:100%;height:auto}
     .shop-window:focus-visible{outline:3px solid #b7ed70;outline-offset:4px}
-    @media(prefers-reduced-motion:no-preference){.shop-photo{animation:window-entry 1.15s ease-out both}@keyframes window-entry{from{transform:scale(1.045)}to{transform:scale(1)}}}
-    @media(max-width:680px){.shop-window{order:-1}.hero-inner{padding-top:22px;gap:28px}.shop-photo{aspect-ratio:16/9}}
+    @media(prefers-reduced-motion:no-preference){.shop-window{animation:window-entry .8s ease-out both}@keyframes window-entry{from{opacity:.75;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}}
+    @media(max-width:680px){.shop-window{order:-1;width:min(100%,320px)}.hero-inner{padding-top:22px;gap:28px}}
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JPZV0LSG6G"></script>
@@ -108,8 +105,7 @@
           <a class="button" href="#servicios">Nuestros servicios <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a>
         </div>
         <a class="shop-window" href="#productos">
-          <img class="shop-photo" src="preview/vidriera-taller.jpg" width="1536" height="864" alt="Peladora Andis, cuchillas, shampoo y accesorios en el taller de Pablo">
-          <span class="shop-caption"><img src="preview/hero-fieldservices.jpg" alt="" width="54" height="72"><strong>Conocé todos nuestros productos</strong><span aria-hidden="true">↗</span></span>
+          <img class="shop-photo" src="preview/vidriera-panopet.webp" width="941" height="1672" alt="Conocé todos nuestros productos. Ahora también productos Pañopet. Ver el catálogo de FieldServices.">
         </a>
         <span class="hero-index" aria-hidden="true">01 / FABRICACIÓN · VENTA · SERVICIO</span>
       </div>
