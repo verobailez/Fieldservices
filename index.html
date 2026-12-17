@@ -80,6 +80,20 @@
     @media(prefers-reduced-motion:no-preference){.shop-window{animation:window-entry .8s ease-out both}@keyframes window-entry{from{opacity:.75;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}}
     @media(max-width:680px){.shop-window{order:-1;width:min(100%,320px)}.hero-inner{padding-top:22px;gap:28px}}
   .envios-titulo{display:block;margin-bottom:.3em;color:#fff8eb;font-size:clamp(1.5rem,3vw,2.15rem);line-height:1.15}
+
+    .downloads{padding:76px 0 82px;background:var(--forest);color:var(--cream);border-top:1px solid var(--line)}
+    .downloads .section-head{border-color:var(--line)}
+    .downloads .section-head h2{font-size:clamp(3rem,6vw,5.5rem)}
+    .downloads .section-head p{color:var(--muted);max-width:37ch}
+    .download-card{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,70px);padding:clamp(20px,4vw,50px);background:#f6f5ef;border:1px solid #b9c8b9;color:var(--dark)}
+    .download-cover{display:block;max-width:340px;width:100%;margin:auto;border:1px solid #d0dbd0;box-shadow:0 12px 27px #10211920;background:white}
+    .download-cover img{display:block;width:100%;height:auto}
+    .download-copy h3{font:800 clamp(2.8rem,5vw,4.6rem)/.92 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:10px 0 20px}
+    .download-copy p{font-size:1rem;line-height:1.6;max-width:50ch;margin:0 0 18px;color:#395246}
+    .download-copy .download-meta{font-size:.9rem;color:#4e6355;margin:14px 0 0}
+    .download-button{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:#286e42;color:white;padding:17px 23px;font-weight:700;font-size:1rem;text-align:center}
+    .download-button:hover{background:#194f30}.download-button:focus-visible,.download-cover:focus-visible{outline:3px solid var(--copper);outline-offset:4px}
+    @media(max-width:680px){.downloads{padding:56px 0 64px}.download-card{grid-template-columns:1fr;gap:24px}.download-copy{grid-row:1}.download-button{display:flex;width:100%}.download-cover{max-width:280px}.header-right{gap:6px;flex-wrap:wrap;justify-content:space-between}.header-right a{letter-spacing:.035em}.header-right .header-contact{padding:7px 6px}html{scroll-padding-top:130px}}
   </style>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-JPZV0LSG6G"></script>
@@ -95,7 +109,7 @@
     <div class="wrap header-inner">
       <a class="brand" href="#inicio" aria-label="FieldServices, inicio">FIELD<span>SERVICES</span></a>
       <nav class="header-right" aria-label="Navegación principal">
-        <a href="#servicios">Servicios</a><a href="#productos">Productos</a>
+        <a href="#servicios">Servicios</a><a href="#productos">Productos</a><a href="#descargas">Descargas</a>
         <a class="header-contact" href="https://wa.me/5491160251484" target="_blank" rel="noopener noreferrer">Contactanos ↗</a>
       </nav>
     </div>
@@ -114,6 +128,25 @@
           <img class="shop-photo" src="preview/vidriera-reparamos-y-afilamos.webp" width="941" height="1672" alt="Conocé todos nuestros productos. Ahora también productos Pañopet. Reparamos y afilamos. Ver el catálogo de FieldServices.">
         </a>
         <span class="hero-index" aria-hidden="true">01 / FABRICACIÓN · VENTA · SERVICIO</span>
+      </div>
+    </section>
+
+    <section class="downloads" id="descargas" aria-labelledby="titulo-descargas">
+      <div class="wrap">
+        <div class="section-head"><div><h2 id="titulo-descargas">Descargas gratuitas</h2></div><p>Recursos para profesionales de la peluquería canina.</p></div>
+        <article class="download-card">
+          <a class="download-cover" href="descargas/FieldServices_Almanaque_2027.png" target="_blank" rel="noopener noreferrer" aria-label="Ver imagen completa del almanaque 2027">
+            <img src="descargas/FieldServices_Almanaque_2027.png" alt="Almanaque FieldServices 2027 con cuatro perros, los doce meses y recordatorios de service" width="1489" height="2105" loading="lazy">
+          </a>
+          <div class="download-copy">
+            <p><strong>¡Nuestro regalo para vos!</strong></p>
+            <h3>Almanaque 2027</h3>
+            <p>Descargalo gratis, imprimilo y colocalo en tu espacio de trabajo. Incluye los doce meses y espacios para registrar el último y el próximo service de tus equipos.</p>
+            <p><strong>Cuidamos las herramientas de quienes cuidan a los que tanto amamos.</strong></p>
+            <a class="download-button" href="descargas/FieldServices_Almanaque_2027.pdf" download="FieldServices_Almanaque_2027.pdf">Descargar almanaque 2027</a>
+            <p class="download-meta">PDF · Formato A4 · Una página · Sin registro</p>
+          </div>
+        </article>
       </div>
     </section>
     <section class="services" id="servicios" aria-labelledby="titulo-servicios">
